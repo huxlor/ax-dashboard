@@ -1,0 +1,9 @@
+@import "tailwindcss/theme" reference;
+
+.link {
+    @apply hover:text-gray-300;
+}
+
+.active-link {
+    @apply text-gray-300 underline;
+}
